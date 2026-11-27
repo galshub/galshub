@@ -44,6 +44,13 @@ Os números abaixo refletem código real, commitado, testado e em operação con
 
 ## 🏗️ Os 3 Pilares de Especialidade
 
+<p align="center">
+  <img src="assets/pilares_triad.jpg" alt="Os 3 Pilares de Especialidade // Core Engineering Triad" width="100%" style="border-radius: 14px; max-width: 900px;" />
+</p>
+
+<details>
+<summary><b>📐 Ver Diagrama de Arquitetura Mermaid</b></summary>
+
 ```mermaid
 flowchart TD
     subgraph Pilar1["🚀 1. WebApp Development & PWA"]
@@ -70,6 +77,8 @@ flowchart TD
     Pilar1 --> Pilar2
     Pilar2 --> Pilar3
 ```
+
+</details>
 
 ---
 
