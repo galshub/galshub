@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="assets/hero_banner.jpg" alt="André Cerciari (@galshub) - Software Engineering, WebApp & AI Deployment" width="100%" style="border-radius: 14px; max-width: 900px;" />
+</p>
+
 # André Cerciari (`@galshub`)
 ### **Software Engineer | WebApp Architect | AI Deployment & Multi-Agent Systems**
 
@@ -9,7 +13,7 @@
 [![Email](https://img.shields.io/badge/Contact-andre.cerciari%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andre.cerciari@gmail.com)
 
 <p align="center">
-  <em>Especialista em construir produtos web escaláveis, arquiteturas híbridas de IA (LLMs com triagem zero-token em < 5ms) e pipelines autônomos multi-agente rodando em produção 24/7.</em>
+  <em>Especialista em construir produtos web escaláveis, arquiteturas híbridas de IA (LLMs com triagem zero-token em &lt; 5ms) e pipelines autônomos multi-agente rodando em produção 24/7.</em>
 </p>
 
 ```
@@ -70,6 +74,11 @@ flowchart TD
 ---
 
 ### 🚀 1. WebApp Development (Full-Stack & High-Performance PWA)
+
+<p align="center">
+  <img src="assets/pilar_webapp.jpg" alt="WebApp Development & PWA v8" width="100%" style="border-radius: 12px; max-width: 600px;" />
+</p>
+
 Foco em arquiteturas frontend ultra-responsivas, tipagem estrita de ponta a ponta e interfaces com design refinado (HUD Dark, micro-interações fluidas e gamificação conversacional).
 
 * **Stack:** React 19, TypeScript 5.7, Vite 6, TanStack Query v5, React Router 7, Tailwind CSS, Lucide Icons, Marked.js.
@@ -86,6 +95,11 @@ Foco em arquiteturas frontend ultra-responsivas, tipagem estrita de ponta a pont
 ---
 
 ### 🧠 2. AI Deployment & LLMOps (Hybrid Cognitive Engines & Multi-Agent)
+
+<p align="center">
+  <img src="assets/pilar_ai_agents.jpg" alt="AI Deployment & Multi-Agent Orchestration" width="100%" style="border-radius: 12px; max-width: 600px;" />
+</p>
+
 Engenharia de Inteligência Artificial aplicada ao mundo real: orquestração de LLMs com foco em custo eficiente, latência ultrabaixa e segurança contra injeção de prompts.
 
 * **Stack:** AWS Bedrock (Amazon Nova Lite, Nova Pro, Claude 3.5 Sonnet / Haiku, Titan Embeddings), Google Gemini Flash, SQLite WAL, PyTorch.
@@ -106,6 +120,11 @@ Engenharia de Inteligência Artificial aplicada ao mundo real: orquestração de
 ---
 
 ### 🛡️ 3. Software Engineering, Security & Cloud Infrastructure
+
+<p align="center">
+  <img src="assets/pilar_cybersec.jpg" alt="Software Engineering, Cybersec & Simulation Suite" width="100%" style="border-radius: 12px; max-width: 600px;" />
+</p>
+
 Construção de software robusto, resiliente a falhas e verificado por testes contínuos e auditorias de cibersegurança.
 
 * **Test-Driven & Massive Simulation:** Mais de 11.300 linhas de testes automatizados (`pytest`). Criação da suíte `simulation_suite_200.py` que executa 200 testes de integração ponta a ponta avaliando consistência de entregáveis, conformidade sintática e taxa de sucesso HTTP (100% 200 OK).
